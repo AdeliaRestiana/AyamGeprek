@@ -1,0 +1,50 @@
+.DS_Store
+
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+!application/*/.htaccess
+
+composer.lock
+tests/mocks/database/ci_test.sqlite
+
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+/vendor/
+
+# IDE Files
+#-------------------------
+/nbproject/
+.idea/*
+
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+/tests/tests/
+/tests/results/
+
+# File sensitif & debug
+.env
+debug.php
+test.php
+readlog.php
+write_test.txt
+db_check.php
+test_*.php
+check_schema.php
+schema_dump.php
+temp.html
+my_error_log.txt
+
+# Uploads (file user)
+uploads/*
+!uploads/index.html
+

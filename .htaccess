@@ -1,0 +1,15 @@
+
+RewriteEngine On
+RewriteBase /
+
+# Blokir akses langsung ke folder system dan application
+RewriteRule ^(system|application) - [F,L]
+
+# Izinkan file dan folder yang sudah ada
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Arahkan semua request ke index.php
+RewriteRule ^(.*)$ index.php/$1 [L]
+
+
